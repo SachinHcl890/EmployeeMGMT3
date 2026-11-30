@@ -9,7 +9,7 @@
       "EmployeeAPI/1.0.0": {
         "dependencies": {
           "Microsoft.OpenApi": "3.11.0",
-          "Swashbuckle.AspNetCore": "11.0.1"
+          "Swashbuckle.AspNetCore": "10.0.1"
         },
         "runtime": {
           "EmployeeAPI.dll": {}
@@ -23,40 +23,40 @@
           }
         }
       },
-      "Swashbuckle.AspNetCore/11.0.1": {
+      "Swashbuckle.AspNetCore/10.0.1": {
         "dependencies": {
-          "Swashbuckle.AspNetCore.Swagger": "11.0.1",
-          "Swashbuckle.AspNetCore.SwaggerGen": "11.0.1",
-          "Swashbuckle.AspNetCore.SwaggerUI": "11.0.1"
+          "Swashbuckle.AspNetCore.Swagger": "10.0.1",
+          "Swashbuckle.AspNetCore.SwaggerGen": "10.0.1",
+          "Swashbuckle.AspNetCore.SwaggerUI": "10.0.1"
         }
       },
-      "Swashbuckle.AspNetCore.Swagger/11.0.1": {
+      "Swashbuckle.AspNetCore.Swagger/10.0.1": {
         "dependencies": {
           "Microsoft.OpenApi": "3.11.0"
         },
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.Swagger.dll": {
-            "assemblyVersion": "11.0.1.0",
-            "fileVersion": "11.0.1.3345"
+            "assemblyVersion": "10.0.1.0",
+            "fileVersion": "10.0.1.1964"
           }
         }
       },
-      "Swashbuckle.AspNetCore.SwaggerGen/11.0.1": {
+      "Swashbuckle.AspNetCore.SwaggerGen/10.0.1": {
         "dependencies": {
-          "Swashbuckle.AspNetCore.Swagger": "11.0.1"
+          "Swashbuckle.AspNetCore.Swagger": "10.0.1"
         },
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
-            "assemblyVersion": "11.0.1.0",
-            "fileVersion": "11.0.1.3345"
+            "assemblyVersion": "10.0.1.0",
+            "fileVersion": "10.0.1.1964"
           }
         }
       },
-      "Swashbuckle.AspNetCore.SwaggerUI/11.0.1": {
+      "Swashbuckle.AspNetCore.SwaggerUI/10.0.1": {
         "runtime": {
           "lib/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
-            "assemblyVersion": "11.0.1.0",
-            "fileVersion": "11.0.1.3345"
+            "assemblyVersion": "10.0.1.0",
+            "fileVersion": "10.0.1.1964"
           }
         }
       }
@@ -75,33 +75,33 @@
       "path": "microsoft.openapi/3.11.0",
       "hashPath": "microsoft.openapi.3.11.0.nupkg.sha512"
     },
-    "Swashbuckle.AspNetCore/11.0.1": {
+    "Swashbuckle.AspNetCore/10.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-udw95V+yj51HjaSs0+OiLYO9KrSylm2ebPH/7N41e8qQ+k/mCtXwiWaMbAW3kOPfE4yhe5sFOd1hNV+M8fXiqA==",
-      "path": "swashbuckle.aspnetcore/11.0.1",
-      "hashPath": "swashbuckle.aspnetcore.11.0.1.nupkg.sha512"
+      "sha512": "sha512-177+JNAV5TNvy8gLCdrcWBY9n2jdkxiHQDY4vhaExeqUpKrOqDatCcm/kW3kze60GqfnZ2NobD/IKiAPOL+CEw==",
+      "path": "swashbuckle.aspnetcore/10.0.1",
+      "hashPath": "swashbuckle.aspnetcore.10.0.1.nupkg.sha512"
     },
-    "Swashbuckle.AspNetCore.Swagger/11.0.1": {
+    "Swashbuckle.AspNetCore.Swagger/10.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-tTcRgM4wIEYZEHMUi0f3miviaIBrsmLtyT6Hl+cp3VBsMHkGbXgDal3QEOaMg6wU36radS2iXZakN7xMFt5u1w==",
-      "path": "swashbuckle.aspnetcore.swagger/11.0.1",
-      "hashPath": "swashbuckle.aspnetcore.swagger.11.0.1.nupkg.sha512"
+      "sha512": "sha512-HJYFSP18YF1Z6LCwunL+v8wuZUzzvcjarB8AJna/NVVIpq11FH9BW/D/6abwigu7SsKRbisStmk8xu2mTsxxHg==",
+      "path": "swashbuckle.aspnetcore.swagger/10.0.1",
+      "hashPath": "swashbuckle.aspnetcore.swagger.10.0.1.nupkg.sha512"
     },
-    "Swashbuckle.AspNetCore.SwaggerGen/11.0.1": {
+    "Swashbuckle.AspNetCore.SwaggerGen/10.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-QRnhVGmkzSiD+9WAlYWfCjwD1erUjQjP1Y73Q2yaw0a5RqCvXsOMqyY7gyaSAIx/Q4TWmGpcAPjWk7Z6dPipAQ==",
-      "path": "swashbuckle.aspnetcore.swaggergen/11.0.1",
-      "hashPath": "swashbuckle.aspnetcore.swaggergen.11.0.1.nupkg.sha512"
+      "sha512": "sha512-vMMBDiTC53KclPs1aiedRZnXkoI2ZgF5/JFr3Dqr8KT7wvIbA/MwD+ormQ4qf25gN5xCrJbmz/9/Z3RrpSofMA==",
+      "path": "swashbuckle.aspnetcore.swaggergen/10.0.1",
+      "hashPath": "swashbuckle.aspnetcore.swaggergen.10.0.1.nupkg.sha512"
     },
-    "Swashbuckle.AspNetCore.SwaggerUI/11.0.1": {
+    "Swashbuckle.AspNetCore.SwaggerUI/10.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Mu0j015xm7W/Axz6J6bXrh+/qEiyUGQUIGrWWvivv732yO1LtnmyV3zRwWB1dOFvlrU/CWUZqIYe1+hIcsCacg==",
-      "path": "swashbuckle.aspnetcore.swaggerui/11.0.1",
-      "hashPath": "swashbuckle.aspnetcore.swaggerui.11.0.1.nupkg.sha512"
+      "sha512": "sha512-a2eLI/fCxJ3WH+H1hr7Q2T82ZBk20FfqYBEZ9hOr3f+426ZUfGU2LxYWzOJrf5/4y6EKShmWpjJG01h3Rc+l6Q==",
+      "path": "swashbuckle.aspnetcore.swaggerui/10.0.1",
+      "hashPath": "swashbuckle.aspnetcore.swaggerui.10.0.1.nupkg.sha512"
     }
   }
 }
