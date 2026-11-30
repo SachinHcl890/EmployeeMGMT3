@@ -16,7 +16,7 @@ namespace EmployeeAPI.Controllers
             new Employee
             {
                 Id = 1,
-                Name = "Bhoomi",
+                Name = "Sachin",
                 Department = "IT",
                 Designation = "Student",
                 Salary = 10000000
@@ -24,7 +24,7 @@ namespace EmployeeAPI.Controllers
             new Employee
             {
                 Id = 2,
-                Name = "Ananya",
+                Name = "Rishabh",
                 Department = "IT",
                 Designation = "Student",
                 Salary = 10000000
@@ -32,7 +32,7 @@ namespace EmployeeAPI.Controllers
             new Employee
             {
                 Id = 3,
-                Name = "Vidhi",
+                Name = "Rahul",
                 Department = "IT",
                 Designation = "Student",
                 Salary = 10000000
