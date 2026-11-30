@@ -9,7 +9,7 @@ namespace EmployeeAPI.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
-    public class EmployeeControllers : ControllerBase
+    public class EmployeeController : ControllerBase
     {
         private static readonly List<Employee> employees = new List<Employee>()
         {
